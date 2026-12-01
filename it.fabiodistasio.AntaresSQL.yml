@@ -27,10 +27,12 @@ modules:
     build-commands:
       - ar x antares.deb
       - rm -f antares.deb
-      - tar -xf data.tar.xz
-      - rm -f control.tar.gz data.tar.xz debian-binary
-      - cp -r opt/* usr/* /app
-      - rm -rf opt usr
+      # Only the Electron app in /opt is needed: desktop file, icons and
+      # metainfo are provided by this repo with the Flatpak app-id
+      - tar -xf data.tar.xz ./opt/Antares
+      - rm -f control.tar.* data.tar.xz debian-binary
+      - mv opt/Antares /app/Antares
+      - rm -rf opt
       - install -Dm755 startantares /app/bin/startantares
       - install -D it.fabiodistasio.AntaresSQL.metainfo.xml -t /app/share/metainfo/
       - install -D it.fabiodistasio.AntaresSQL.desktop -t /app/share/applications/
