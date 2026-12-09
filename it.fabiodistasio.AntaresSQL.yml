@@ -17,6 +17,8 @@ finish-args:
   - --filesystem=~/.config/gtk-3.0:ro
   - --filesystem=~/.config/kdeglobals:ro
   - --talk-name=org.freedesktop.secrets
+  # AI agents: the user's agent CLIs run on the host through flatpak-spawn --host
+  - --talk-name=org.freedesktop.Flatpak
   - --env=XCURSOR_PATH=/run/host/user-share/icons:/run/host/share/icons
 
 modules:
