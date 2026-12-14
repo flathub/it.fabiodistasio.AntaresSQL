@@ -6,30 +6,76 @@
    <metadata_license>CC0-1.0</metadata_license>
    <project_license>MIT</project_license>
    <developer_name>Fabio Di Stasio</developer_name>
-   <summary>A modern, fast and productivity driven SQL client with a focus in UX</summary>
    <url type="homepage">https://antares-sql.app/</url>
    <url type="bugtracker">https://github.com/antares-sql/antares/issues</url>
    <url type="help">https://github.com/antares-sql/antares/discussions</url>
    <url type="donation">https://paypal.me/fabiodistasio</url>
+   <summary>Modern, open source SQL client</summary>
    <description>
-      <p>Antares is an SQL client that aims to become an useful and complete tool, especially for developers. </p>
-      <p>The main goal is to develop a totally free, full featured, cross platform and open source alternative.
-A modern application created with minimalism and semplicity in mind, with features in the right places, not hundreds of tiny buttons, nested tabs or submenu; productivity comes first.</p>
-      <p>Supported database: </p>
+      <p>Antares SQL is a free and open source SQL client for MySQL/MariaDB, PostgreSQL, SQLite, Firebird SQL and SQL Server, designed above all for developers.</p>
+      <p>It is built around simplicity. Features sit where you expect them, without walls of tiny buttons or nested menus, so you can focus on your data. Antares is and will stay 100% free, with no paid premium features.</p>
+      <p>Features:</p>
       <ul>
-         <li>MySQL/MariaDB</li>
-         <li>PostgreSQL</li>
-         <li>SQLite</li>
-         <li>Firebird SQL</li>
+         <li>Keep several connections open at once, each in its own workspace, with SSL, SSH tunnels and a read-only mode</li>
+         <li>Write queries in an editor with autocompletion that knows your schema, plus formatting, query history and a scratchpad for notes</li>
+         <li>Browse and edit table data, follow foreign keys and export results as JSON, CSV, SQL or PHP</li>
+         <li>Create and edit tables, views, triggers, stored procedures, functions and scheduled events</li>
+         <li>Import and export SQL dumps</li>
+         <li>Split your tabs into two groups and find any command with the command palette</li>
+         <li>Ask an optional AI assistant about your database: use the coding agent you already have, or a local model through Ollama. Every query it writes waits for your confirmation before it runs.</li>
+         <li>Pick a dark or light theme, or one from the community theme gallery, and choose your own fonts</li>
+         <li>Use the whole app with the keyboard or a screen reader, in 21 languages, including right-to-left layouts</li>
       </ul>
    </description>
    <screenshots>
       <screenshot type="default">
-         <image type="source">http://assets.fabiodistasio.it/antares/antares-sql.jpg</image>
+         <caption>Browse and edit table data</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/01-table-data.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Write queries with autocompletion that knows your schema</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/02-query-editor.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Create and edit tables</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/03-table-structure.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Split your tabs into two groups</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/04-split-tabs.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Find any command with the command palette</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/05-command-palette.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Pick a theme from the community theme gallery</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/06-theme-gallery.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Edit stored routines, functions, triggers and events</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/07-routine-editor-theme.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Light theme, here connected to SQL Server</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/08-light-theme-sqlserver.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Connect with SSL, SSH tunnels and a read-only mode</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/09-new-connection.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Fill tables with realistic fake rows</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/10-insert-fake-rows.png</image>
+      </screenshot>
+      <screenshot>
+         <caption>Ask the optional AI assistant about your database</caption>
+         <image type="source">https://antares-sql.app/images/screenshots/11-ai-agent-chat.png</image>
       </screenshot>
    </screenshots>
    <content_rating type="oars-1.1" />
    <releases>
+      <release version="1.0.0" date="2026-12-14"/>
       <release version="0.7.35" date="2025-06-20"/>
       <release version="0.7.34" date="2025-02-14"/>
       <release version="0.7.32" date="2025-02-14"/>

@@ -42,8 +42,8 @@ modules:
       - type: file
         dest-filename: antares.deb
         only-arches: [x86_64]
-        url: https://github.com/antares-sql/antares/releases/download/v0.7.35/Antares-0.7.35-linux_amd64.deb
-        sha256: 8939618d216d598f84e824ccab3779776513e13fc6f64ef23706354e0e178278
+        url: https://github.com/antares-sql/antares/releases/download/v1.0.0/Antares-1.0.0-linux_amd64.deb
+        sha256: fc58659fd08519cb8fc0e48d5d1c60bf8cdde2259f6c946cf8bcd9e818ca82c9
         x-checker-data:
           is-main-source: true
           type: json
@@ -56,8 +56,8 @@ modules:
       - type: file
         dest-filename: antares.deb
         only-arches: [aarch64]
-        url: https://github.com/antares-sql/antares/releases/download/v0.7.35/Antares-0.7.35-linux_arm64.deb
-        sha256: 33928883fc73e866bae333e9cff98332955332b21088d46e2cd82b49275af1b3
+        url: https://github.com/antares-sql/antares/releases/download/v1.0.0/Antares-1.0.0-linux_arm64.deb
+        sha256: 29c08d8d3ed905a6fdd72c199de2699d3a41ff421f634acf6ed38617e459dd2a
         x-checker-data:
           type: json
           url: https://api.github.com/repos/antares-sql/antares/releases/latest
